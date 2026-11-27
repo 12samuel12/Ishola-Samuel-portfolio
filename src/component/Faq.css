@@ -1,0 +1,135 @@
+.faq-section {
+    padding: 5rem 1.5rem;
+    background: #f4f7ff;
+    color: #17233c;
+}
+
+.faq-content {
+    display: grid;
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    align-items: start;
+    gap: 3.5rem;
+    width: min(100%, 1100px);
+    margin: 0 auto;
+}
+
+.faq-eyebrow {
+    margin-bottom: 0.75rem;
+    color: #0056b3;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.faq-heading h2 {
+    max-width: 420px;
+    margin-bottom: 1rem;
+    font-size: 2.6rem;
+    line-height: 1.1;
+}
+
+.faq-intro {
+    max-width: 390px;
+    color: #52627a;
+    font-size: 1.02rem;
+    line-height: 1.7;
+}
+
+.faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+}
+
+.faq-item {
+    border: 1px solid #d9e2f2;
+    border-radius: 8px;
+    background: #ffffff;
+    transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.faq-item.is-open {
+    border-color: #b7c9eb;
+    box-shadow: 0 8px 20px rgba(12, 25, 59, 0.05);
+}
+
+.faq-item h3 {
+    margin: 0;
+}
+
+.faq-trigger {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+    padding: 1.15rem 1.25rem;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: #17233c;
+    font-family: inherit;
+    font-size: 1.03rem;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+}
+
+.faq-trigger:hover {
+    color: #0056b3;
+}
+
+.faq-trigger:focus-visible {
+    outline: 3px solid #6b91ff;
+    outline-offset: 2px;
+}
+
+.faq-chevron {
+    flex-shrink: 0;
+    color: #0056b3;
+    transition: transform 200ms ease;
+}
+
+.faq-item.is-open .faq-chevron {
+    transform: rotate(180deg);
+}
+
+.faq-panel {
+    padding: 0 1.25rem 1.2rem;
+}
+
+.faq-panel p {
+    color: #52627a;
+    font-size: 0.96rem;
+    line-height: 1.7;
+}
+
+@media (max-width: 860px) {
+    .faq-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .faq-heading h2,
+    .faq-intro {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 760px) {
+    .faq-section {
+        padding: 3.5rem 1.25rem;
+    }
+
+    .faq-heading h2 {
+        font-size: 2.2rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .faq-item,
+    .faq-chevron {
+        transition: none;
+    }
+}

@@ -1,0 +1,57 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #17233c;
+  overflow-x: clip;
+}
+
+section[id] {
+  scroll-margin-top: 72px;
+}
+
+[data-reveal]:not([data-revealed='true']) {
+  opacity: 0;
+  transform: translateY(22px);
+}
+
+[data-reveal='left']:not([data-revealed='true']) {
+  transform: translateX(-24px);
+}
+
+[data-reveal='right']:not([data-revealed='true']) {
+  transform: translateX(24px);
+}
+
+[data-reveal='scale']:not([data-revealed='true']) {
+  transform: translateY(18px) scale(0.97);
+}
+
+[data-reveal]:not([data-reveal-settled='true']) {
+  transition:
+    opacity 650ms cubic-bezier(0.2, 0.7, 0.2, 1) var(--reveal-delay, 0ms),
+    transform 650ms cubic-bezier(0.2, 0.7, 0.2, 1) var(--reveal-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  [data-reveal]:not([data-revealed='true']),
+  [data-reveal]:not([data-reveal-settled='true']) {
+    opacity: 1;
+    transform: none;
+    transition: none;
+    will-change: auto;
+  }
+}

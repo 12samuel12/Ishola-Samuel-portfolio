@@ -1,0 +1,182 @@
+.work-section {
+	padding: 5rem 1.5rem;
+	background: #fff;
+	color: #17233c;
+}
+
+.work-content {
+	width: min(100%, 1120px);
+	margin: 0 auto;
+}
+
+.work-intro {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(280px, 0.8fr);
+	align-items: end;
+	gap: 3rem;
+	margin-bottom: 2rem;
+}
+
+.work-eyebrow {
+	display: flex;
+	align-items: center;
+	gap: 0.6rem;
+	margin-bottom: 0.8rem;
+	color: #0056b3;
+	font-size: 0.8rem;
+	font-weight: 700;
+	text-transform: uppercase;
+}
+
+.work-eyebrow span {
+	color: #7a879b;
+	font-weight: 500;
+}
+
+.work-intro h2 {
+	font-size: 3rem;
+	line-height: 1.05;
+}
+
+.work-summary p {
+	max-width: 500px;
+	margin-bottom: 1.2rem;
+	color: #52627a;
+	font-size: 1.05rem;
+	line-height: 1.7;
+}
+
+.work-visit {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.55rem;
+	padding: 0.75rem 1rem;
+	border-radius: 5px;
+	background: blue;
+	color: white;
+	font-weight: 700;
+	text-decoration: none;
+	transition: background-color 180ms ease, transform 180ms ease;
+}
+
+.work-visit:hover {
+	transform: translateY(-2px);
+	background: #0056b3;
+}
+
+.work-visit:focus-visible,
+.work-preview:focus-visible {
+	outline: 3px solid #6b91ff;
+	outline-offset: 4px;
+}
+
+.work-preview {
+	display: block;
+	overflow: hidden;
+	border: 1px solid #d9e2f2;
+	border-radius: 7px;
+	background: #f3f7ff;
+}
+
+.work-preview img {
+	display: block;
+	width: 100%;
+	height: auto;
+	transition: transform 350ms ease;
+}
+
+.work-preview:hover img {
+	transform: scale(1.015);
+}
+
+.work-details {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 1rem;
+	padding-top: 1rem;
+	color: #52627a;
+	font-size: 0.9rem;
+}
+
+.work-details p {
+	font-weight: 700;
+}
+
+.work-details p span {
+	padding: 0 0.3rem;
+	color: #98a5b8;
+}
+
+.work-details ul {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem 1.25rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.work-testimonial {
+	margin: 2rem 0 0;
+	padding: 1.25rem 1.5rem;
+	border-left: 4px solid #0056b3;
+	background: #f4f7ff;
+    border-radius: 5px;
+}
+
+.work-testimonial-label {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	gap: 0.4rem 1rem;
+	margin-bottom: 0.75rem;
+	color: #0056b3;
+	font-size: 0.8rem;
+	font-weight: 700;
+    
+}
+
+.work-testimonial-label span + span {
+	color: #687891;
+	font-weight: 500;
+}
+
+.work-testimonial blockquote {
+	max-width: 850px;
+	color: #263d61;
+	font-size: 1.1rem;
+	line-height: 1.7;
+}
+
+@media (max-width: 700px) {
+	.work-section {
+		padding: 3.5rem 1.25rem;
+	}
+
+	.work-intro {
+		grid-template-columns: 1fr;
+		gap: 1rem;
+		margin-bottom: 1.5rem;
+	}
+
+	.work-intro h2 {
+		font-size: 2.5rem;
+	}
+
+	.work-summary p {
+		font-size: 1rem;
+	}
+
+	.work-details {
+		align-items: flex-start;
+		flex-direction: column;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.work-visit,
+	.work-preview img {
+		transition: none;
+	}
+}
