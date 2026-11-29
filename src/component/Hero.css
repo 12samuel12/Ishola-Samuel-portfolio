@@ -204,12 +204,166 @@
     animation: hero-float 6s ease-in-out 900ms infinite;
 }
 
-.hero .hero-right img {
-    display: block;
-    width: 100%;
-    height: auto;
-    object-fit: cover;
+.hero-showcase {
+    overflow: hidden;
+    border: 1px solid #d9e2f2;
+    border-radius: 16px;
+    background: #ffffff;
+    box-shadow: 0 22px 48px rgba(12, 25, 59, 0.12);
 }
+
+.showcase-topbar {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #e5ebf5;
+    background: #f4f7ff;
+}
+
+.showcase-dots {
+    display: flex;
+    gap: 0.35rem;
+}
+
+.showcase-dots span {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+}
+
+.showcase-dots span:nth-child(1) { background: #ff5f56; }
+.showcase-dots span:nth-child(2) { background: #ffbd2e; }
+.showcase-dots span:nth-child(3) { background: #27c93f; }
+
+.showcase-url {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    flex: 1;
+    padding: 0.3rem 0.7rem;
+    border: 1px solid #d9e2f2;
+    border-radius: 6px;
+    background: #ffffff;
+    color: #52627a;
+    font-size: 0.76rem;
+    font-weight: 600;
+}
+
+.showcase-url svg {
+    color: #0056b3;
+}
+
+.showcase-body {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    padding: 1.15rem;
+}
+
+.showcase-banner {
+    padding: 1.1rem;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #0c193b 0%, #0056b3 100%);
+    color: #ffffff;
+}
+
+.showcase-banner-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    margin-bottom: 0.75rem;
+    font-size: 0.76rem;
+    font-weight: 600;
+    color: #d6e2ff;
+}
+
+.showcase-live-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #34d399;
+    box-shadow: 0 0 0 3px rgba(52, 211, 153, 0.25);
+}
+
+.showcase-bar {
+    height: 10px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.88);
+}
+
+.showcase-bar-lg {
+    width: 82%;
+    margin-bottom: 0.5rem;
+}
+
+.showcase-bar-md {
+    width: 54%;
+    background: rgba(214, 226, 255, 0.45);
+}
+
+.showcase-cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+}
+
+.showcase-mini-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    padding: 0.85rem;
+    border: 1px solid #d9e2f2;
+    border-radius: 10px;
+    background: #f8faff;
+}
+
+.showcase-mini-icon {
+    display: inline-grid;
+    place-items: center;
+    width: 30px;
+    height: 30px;
+    margin-bottom: 0.35rem;
+    border-radius: 7px;
+    background: #eaf0ff;
+    color: #0056b3;
+}
+
+.showcase-mini-card strong {
+    color: #17233c;
+    font-size: 0.88rem;
+}
+
+.showcase-mini-card span:last-child {
+    color: #52627a;
+    font-size: 0.76rem;
+}
+
+.showcase-code {
+    padding: 0.8rem 0.95rem;
+    border-radius: 9px;
+    background: #0c193b;
+    color: #d6e2ff;
+    font-size: 0.78rem;
+}
+
+.showcase-code-head {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin-bottom: 0.35rem;
+    color: #8ab4ff;
+    font-size: 0.72rem;
+    font-weight: 600;
+}
+
+.showcase-code code {
+    font-family: Consolas, Monaco, 'Courier New', monospace;
+}
+
+.code-key { color: #8ab4ff; }
+.code-val { color: #34d399; }
+.code-str { color: #fbbf24; }
 
 .hero-badge {
     position: absolute;
@@ -282,7 +436,7 @@
         width: 100%;
         max-width: 420px;
         margin: 0 auto;
-        padding: 1.1rem 1rem 0;
+        padding: 0.9rem;
         border: 1px solid #d9e2f2;
         border-radius: 24px;
         background: linear-gradient(155deg, #eaf0ff 0%, #ffffff 70%);
@@ -295,15 +449,16 @@
     }
 
     .hero-image-frame {
-        display: flex;
-        justify-content: center;
+        width: 100%;
     }
 
-    .hero .hero-right img {
-        width: auto;
-        max-width: 100%;
-        max-height: 220px;
-        object-fit: contain;
+    .showcase-body {
+        gap: 0.7rem;
+        padding: 0.9rem;
+    }
+
+    .showcase-banner {
+        padding: 0.85rem;
     }
 
     .hero-badge {
@@ -313,13 +468,13 @@
     }
 
     .hero-badge-top {
-        top: 12px;
-        right: 12px;
+        top: 10px;
+        right: 10px;
     }
 
     .hero-badge-bottom {
-        bottom: 12px;
-        left: 12px;
+        bottom: 10px;
+        left: 10px;
     }
 
     .hero .hero-left {
@@ -370,11 +525,15 @@
 
     .hero .hero-right {
         border-radius: 20px;
-        padding: 0.9rem 0.75rem 0;
+        padding: 0.75rem;
     }
 
-    .hero .hero-right img {
-        max-height: 195px;
+    .showcase-cards {
+        gap: 0.55rem;
+    }
+
+    .showcase-mini-card {
+        padding: 0.7rem;
     }
 
     .hero .hero-left h2 {

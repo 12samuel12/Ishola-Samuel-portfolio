@@ -34,7 +34,17 @@ const About = () => {
         </div>
 
         <figure className="about-portrait" data-reveal="right" style={{ '--reveal-delay': '180ms' }}>
-          <img src="/hero.png" alt="Teejay, web developer and designer" />
+          <div className="about-visual" aria-hidden="true">
+            <div className="about-visual-ring">
+              <img src="/logo.svg" alt="" className="about-visual-logo" />
+            </div>
+            <p className="about-visual-tagline">Design · Code · Launch</p>
+            <div className="about-visual-tags">
+              <span>Responsive UI</span>
+              <span>React &amp; Vite</span>
+              <span>Fast &amp; Clean</span>
+            </div>
+          </div>
           <figcaption>Teejay <span>Web developer &amp; designer</span></figcaption>
         </figure>
       </div>
